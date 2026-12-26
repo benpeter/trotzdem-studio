@@ -1,0 +1,21 @@
+{
+  "trotzdem": 1,
+  "id": "studio-titles",
+  "name": "Claude Sonnet via Studio",
+  "version": "0.2.1",
+  "about": "Claude writes the titles of your Slack tasks and can suggest labels for your tasks, through Studio on your Mac.",
+  "main": "plugin.js",
+  "does": ["titles", "suggestions"],
+  "signIn": { "type": "app", "name": "Studio", "socket": "~/.local/state/fluffyjaws-studio/apps.sock" },
+  "changes": [
+    "Claude can suggest labels for the task you select: area, project, tags, people and waiting for.",
+    "That is off until you turn on “Suggest labels with Claude Sonnet via Studio” on this page. Titles stay as they are.",
+    "The plugin is now called Claude Sonnet via Studio. Studio asks you once more to allow Trotzdem."
+  ],
+  "privacy": {
+    "consent": "Slack messages you turn into tasks leave your Mac, even private and customer ones. With suggestions on, tasks do too.",
+    "sends": "For a title: the message or thread, its names and channel, and your name. For labels: the task, up to 8 similar ones with labels and note names, and all areas, projects, tags and people.",
+    "to": "Adobe’s internal AI service, through Studio and your Adobe sign-in. There, Claude by Anthropic writes the title or picks the labels.",
+    "keeps": "What is kept, and for how long, depends on how Studio handles the AI requests it is handed."
+  }
+}
